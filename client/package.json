@@ -1,0 +1,7 @@
+{
+  "name": "smartcons-client",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "cd .. && vite build"
+  }
+}

@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Allow: /despre
+Allow: /servicii  
+Allow: /preturi
+Allow: /calculator
+Allow: /blog
+Allow: /blog/*
+Allow: /contact
+Allow: /faq
+Allow: /testimoniale
+
+Disallow: /admin
+Disallow: /api/
+Disallow: /.git
+Disallow: /node_modules
+
+# Sitemap
+Sitemap: https://smart-cons.ro/sitemap.xml
